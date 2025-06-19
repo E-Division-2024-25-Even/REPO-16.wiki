@@ -91,14 +91,6 @@
 │   ├── H-Bridge Motor Driver (L298N / L293D)  
 │   └── Power Supply (Battery / USB / Solar)  
 │  
-├── Control Motor Direction  
-│   ├── Forward Rotation → Petals Open  
-│   └── Reverse Rotation → Petals Close  
-│  
-├── Limit Motion  
-│   ├── Limit Switches at full-open/full-close  
-│   └── Time-controlled motor cut-off  
-│  
 ├── Safety & Power Management  
 │   ├── Auto Sleep Mode after task  
 │   └── Low Voltage Operation (5V–12V)
@@ -117,13 +109,7 @@
 │   ├── Angular Rotation (0°–180°)  
 │   ├── Smooth, Gradual Motion  
 │   └── Controlled via precise angle settings  
-│  
-├── Synchronized Rotation (if multiple petals)  
-│   ├── Simultaneous angle update  
-│   └── Symmetrical animation effect  
-│  
-├── Feedback / Adjustment  
-│   └── Add sensors for position or motion tuning
+ 
 
 ---
 
