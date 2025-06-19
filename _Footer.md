@@ -35,3 +35,36 @@
 | 5          | Connectivity         | Bluetooth             | RGB Control           | IoT Connectivity      | Smart Sync            |
 | 6          | Additional Features  | Temperature Sensor    | Air Quality Sensor    | Haptic Feedback       | Adaptive Petals       |
 | 7          | Stem Movement        | Flexible Material     | Servo Motor           | Shape Memory Alloy    | Hydraulic System      |
+
+
+
+### 🧩 Extended Morphological Chart – Electronic Flower
+
+| Serial No. | Subfunctions           | Concept 1             | Concept 2                 | Concept 3               | Concept 4               | Concept 5               |
+|------------|------------------------|------------------------|----------------------------|--------------------------|--------------------------|--------------------------|
+| 1          | Power Source           | Battery                | Solar Panel                | Wireless Charging        | USB Plug                 | Solar Panel              |
+| 2          | Stem Material          | Plastic                | Metal (Aluminium)          | Carbon Fibre             | Wood                     | Plastic                  |
+| 3          | Opening Mechanism      | Servo Motors           | Pneumatic Actuators/DC Motor | Magnetic System       | Magnetic System          |                          |
+| 4          | Motion Response        | Touch Sensor           | Sound Sensor               | Light Sensor             | Gesture Control          | Light Sensor             |
+| 5          | Power Efficiency       | Auto Sleep Mode        | Solar Recharging           | Low Energy Circuit       | AI Optimized Usage       | Solar Recharging         |
+| 6          | Connectivity           | Bluetooth              | WiFi Smart Home            | Standalone Operation     | Voice Command            | Standalone Operation     |
+| 7          | Purpose                | Decorative             | Interactive Toy            | Educational Model        | Mood Indication          | Interactive Toy          |
+| 8          | Light Control Mode     | Manual Switch          | Auto via LDR               | Mobile App               | Voice Activated          | Timer-Based              |
+| 9          | Interaction Feedback   | LED Blinking Pattern   | Sound Beep                 | Vibration Motor          | Petal Motion             | Color Flash              |
+| 10         | Display Info           | OLED Display           | LED Matrix                 | E-Paper Display          | 7-Segment Display        | No Display               |
+| 11         | Sound Output           | Buzzer                 | Speaker (voice)            | Melodic Tone Generator   | Voice Response Module    | Nature Sound Generator   |
+| 12         | Mood Detection         | Temperature Sensor     | Heart Rate Sensor          | Emotion Sensor (Facial)  | Manual Input Button      | Mobile App Survey        |
+| 13         | Petal Texture/Effect   | Fabric Covered         | Transparent Acrylic        | Glow-In-Dark Paint       | Thermochromic Film       | Silicone Finish          |
+| 14         | AI Integration         | No AI                  | Basic Logic (if-else)      | ML Model for Sensing     | Neural Network Feedback  | AI-Powered Light Pattern |
+
+
+
+| Serial No. | Subfunctions           | Concept 1             | Concept 2           | Concept 3              | Concept 4               | Concept 5               |
+|------------|------------------------|------------------------|----------------------|-------------------------|--------------------------|--------------------------|
+| 1          | Light Control Mode     | Manual Switch         | Auto via LDR        | Mobile App              | Voice Activated          | Timer-Based              |
+| 2          | Interaction Feedback   | LED Blinking Pattern  | Sound Beep          | Vibration Motor         | Petal Motion             | Color Flash              |
+| 3          | Display Info           | OLED Display          | LED Matrix          | E-Paper Display         | 7-Segment Display        | No Display               |
+| 4          | Sound Output           | Buzzer                | Speaker (voice)     | Melodic Tone Generator  | Voice Response Module    | Nature Sound Generator   |
+| 5          | Mood Detection         | Temperature Sensor    | Heart Rate Sensor   | Emotion Sensor (Facial) | Manual Input Button      | Mobile App Survey        |
+| 6          | Petal Texture/Effect   | Fabric Covered        | Transparent Acrylic | Glow-In-Dark Paint      | Thermochromic Film       | Silicone Finish           |
+| 7          | AI Integration         | No AI                 | Basic Logic (if-else)| ML Model for Sensing    | Neural Network Feedback  | AI-Powered Light Pattern |
