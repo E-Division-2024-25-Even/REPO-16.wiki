@@ -24,7 +24,7 @@
 
 
 
-###  Activity 3 – Morphological Chart (Electronic Flower)
+###  Morphological Chart (Electronic Flower)
 
 | Serial No. | Subfunctions        | Means 1              | Means 2              | Means 3              | Means 4              |
 |------------|---------------------|-----------------------|-----------------------|-----------------------|-----------------------|
