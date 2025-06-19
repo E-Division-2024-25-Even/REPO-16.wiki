@@ -21,3 +21,17 @@
 | 17         | All petals move together in sync                     | Connect multiple motors to move simultaneously                      |
 | 18         | The movement looks natural and plant-like            | Use servo motor with slow, smooth transitions                       |
 | 19         | I can easily replace or upgrade motor types          | Use modular mounting for both DC and Servo motors                   |
+
+
+
+###  Activity 3 – Morphological Chart (Electronic Flower)
+
+| Serial No. | Subfunctions        | Means 1              | Means 2              | Means 3              | Means 4              |
+|------------|---------------------|-----------------------|-----------------------|-----------------------|-----------------------|
+| 1          | Power Source         | Solar Panels          | Battery Powered       | Wireless Charging     | USB Charging          |
+| 2          | Activation Method    | Motion Sensor         | Touch Sensor          | Sound Activation      | Mobile App            |
+| 3          | Petal Movement       | Servo Motor           | Pneumatic System      | Shape Memory Alloy    | Magnetic Actuation    |
+| 4          | Lighting             | Wi-Fi Controlled LEDs | Single-Color LEDs     | Glow in the Dark      | OLED Display          |
+| 5          | Connectivity         | Bluetooth             | RGB Control           | IoT Connectivity      | Smart Sync            |
+| 6          | Additional Features  | Temperature Sensor    | Air Quality Sensor    | Haptic Feedback       | Adaptive Petals       |
+| 7          | Stem Movement        | Flexible Material     | Servo Motor           | Shape Memory Alloy    | Hydraulic System      |
