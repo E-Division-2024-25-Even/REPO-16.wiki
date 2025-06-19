@@ -68,3 +68,66 @@
 | 5          | Mood Detection         | Temperature Sensor    | Heart Rate Sensor   | Emotion Sensor (Facial) | Manual Input Button      | Mobile App Survey        |
 | 6          | Petal Texture/Effect   | Fabric Covered        | Transparent Acrylic | Glow-In-Dark Paint      | Thermochromic Film       | Silicone Finish           |
 | 7          | AI Integration         | No AI                 | Basic Logic (if-else)| ML Model for Sensing    | Neural Network Feedback  | AI-Powered Light Pattern |
+
+
+
+  Function Tree – Electronic Flower Mechanism (DC + Servo Motor Based)
+
+**Main Function:**
+→ Animate Petal Movement
+
+---
+
+**1. Opening & Closing Mechanism (DC Motor)**  
+├── Sense User Action  
+│   ├── Touch Sensor  
+│   ├── Push Button  
+│   └── Light Sensor (LDR – for automatic night opening)  
+│  
+├── Process Control Signal  
+│   └── Microcontroller (Arduino/ESP32)  
+│  
+├── Drive DC Motor  
+│   ├── H-Bridge Motor Driver (L298N / L293D)  
+│   └── Power Supply (Battery / USB / Solar)  
+│  
+├── Control Motor Direction  
+│   ├── Forward Rotation → Petals Open  
+│   └── Reverse Rotation → Petals Close  
+│  
+├── Limit Motion  
+│   ├── Limit Switches at full-open/full-close  
+│   └── Time-controlled motor cut-off  
+│  
+├── Safety & Power Management  
+│   ├── Auto Sleep Mode after task  
+│   └── Low Voltage Operation (5V–12V)
+
+---
+
+**2. Rotational Petal Movement (Servo Motor)**  
+├── Trigger Condition  
+│   ├── Timed Interval  
+│   └── Gesture or Button Press  
+│  
+├── Process Signal  
+│   └── PWM Output from Microcontroller  
+│  
+├── Drive Servo Motor  
+│   ├── Angular Rotation (0°–180°)  
+│   ├── Smooth, Gradual Motion  
+│   └── Controlled via precise angle settings  
+│  
+├── Synchronized Rotation (if multiple petals)  
+│   ├── Simultaneous angle update  
+│   └── Symmetrical animation effect  
+│  
+├── Feedback / Adjustment  
+│   └── Add sensors for position or motion tuning
+
+---
+
+**Optional Enhancements:**  
+├── LED Feedback (e.g., glow when moving)  
+├── Sound Output (buzzer/speaker while petals move)  
+└── Mobile App Control (Bluetooth/Wi-Fi)
